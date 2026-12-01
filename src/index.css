@@ -1,0 +1,52 @@
+:root {
+  /* Paleta principal para mi Gaby*/
+  --blue-sky: #75a9e7;
+  --blue-deep: #25438d;
+  --blue-soft: #a8cefc;
+  --blue-night: #0e172a;
+  --blue-darker: #162444;
+
+  /* Rojo de la puerta  */
+  --door-red-center: #d90429;
+  --door-red-dark: #8d0801;
+  --door-red-deep: #3b0200;
+
+  /* Detalles y cremas */
+  --cream-white: #ffffff;
+  --cream-soft: #f0f6ff;
+  --gold-accent: #f59e0b;
+  --gold-glow: rgba(245, 158, 11, 0.6);
+  --blue-glow: rgba(117, 169, 231, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  /* Fondo Azul Celestito / Noche estrellada */
+  background: radial-gradient(circle at top center, var(--blue-sky) 0%, var(--blue-deep) 45%, var(--blue-night) 100%);
+  color: var(--cream-white);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+#root {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  position: relative;
+  padding: 16px;
+}
+
+@media (min-width: 768px) {
+  #root {
+    max-width: 650px;
+  }
+}

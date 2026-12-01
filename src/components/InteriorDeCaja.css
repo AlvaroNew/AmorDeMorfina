@@ -1,0 +1,750 @@
+/* --- PÁGINA FULLSCREEN INTERIOR DE LA CAJA --- */
+.interior-caja-fullscreen {
+  position: fixed;
+  inset: 0;
+  background-color: #fffbeb;
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%237c4a27' fill-opacity='0.08' fill-rule='evenodd'%3E%3Cpath d='M30 8l-8 12h5l-6 10h5l-7 12h22l-7-12h5l-6-10h5zM27 42h6v6h-6zM5 38l-4 6h2.5l-3 5h2.5l-3.5 6h11l-3.5-6h2.5l-3-5h2.5zM3.5 55h3v3h-3zM55 38l-4 6h2.5l-3 5h2.5l-3.5 6h11l-3.5-6h2.5l-3-5h2.5zM53.5 55h3v3h-3z'/%3E%3Cpath d='M30 4l1.5 3h3.5l-2.5 2.5 1 3.5-3.5-2-3.5 2 1-3.5-2.5-2.5h3.5z'/%3E%3C/g%3E%3C/svg%3E");
+  z-index: 4000;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 76px 16px 40px 16px;
+  box-shadow: inset 0 0 90px rgba(245, 158, 11, 0.18);
+  -webkit-overflow-scrolling: touch;
+}
+
+/* BOTÓN VOLVER FIJO */
+.btn-back-top-left {
+  position: fixed;
+  top: 18px;
+  left: 18px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  border: 1.5px solid rgba(124, 74, 39, 0.25);
+  color: #4a2c11;
+  border-radius: 24px;
+  padding: 8px 16px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(74, 44, 17, 0.12);
+  transition: all 0.2s ease;
+  z-index: 5000;
+}
+
+.btn-back-top-left:hover {
+  background: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(74, 44, 17, 0.2);
+}
+
+.interior-caja-wrapper {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ADORNO DE DÍA */
+.interior-badge-adornment {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(245, 158, 11, 0.12);
+  color: #b45309;
+  border: 1px dashed rgba(245, 158, 11, 0.4);
+  padding: 4px 14px;
+  border-radius: 16px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.interior-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #4a2c11;
+  margin-bottom: 14px;
+  letter-spacing: -0.3px;
+}
+
+/* TARJETA CONTENEDORA DE ELEMENTOS */
+.interior-card-container {
+  width: 100%;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(8px);
+  padding: 22px 18px;
+  border-radius: 24px;
+  border: 1.5px solid rgba(124, 74, 39, 0.15);
+  box-shadow: 0 12px 30px rgba(124, 74, 39, 0.08);
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.interior-icon-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+.interior-message-text {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: #5c381e;
+  font-weight: 500;
+  margin: 0;
+  white-space: pre-line;
+  text-align: left;
+  word-break: break-word;
+}
+
+/* FORMATOS ESPECIALES DE TEXTO */
+.text-gaby-blue {
+  color: #38bdf8;
+  font-weight: 800;
+  text-shadow: 0 0 10px rgba(56, 189, 248, 0.3);
+}
+
+.text-canada-green {
+  color: #15803d;
+  font-weight: 800;
+  text-shadow: 0 0 8px rgba(21, 128, 61, 0.2);
+}
+
+.text-calamar-red {
+  color: #ef4444;
+  font-weight: 800;
+  text-shadow: 0 0 8px rgba(239, 68, 68, 0.25);
+}
+
+.text-fashion-blue {
+  color: #38bdf8;
+  font-weight: 800;
+  text-shadow: 0 0 8px rgba(56, 189, 248, 0.25);
+}
+
+.extra-morfina-text {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #4a2c11;
+}
+
+/* DÍA 31: BOTÓN DE FIN POR AHORA */
+.dia31-fin-wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+  padding-top: 10px;
+}
+
+.btn-fin-por-ahora {
+  background: linear-gradient(135deg, #dc2626, #f59e0b, #d97706);
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 14px 32px;
+  font-size: 1.1rem;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  box-shadow: 0 8px 25px rgba(220, 38, 38, 0.4);
+  transition: all 0.25s ease;
+}
+
+/* MINI-JUEGO DÍA 7 */
+.minigame-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+}
+
+.btn-minigame-tap {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  border: none;
+  border-radius: 30px;
+  padding: 12px 28px;
+  font-size: 1.05rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(217, 119, 6, 0.4);
+}
+
+/* MINI-JUEGO DÍA 9: PELOTA REBOTADORA */
+.pelota-game-box {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: opacity 0.45s ease;
+}
+
+.pelota-game-box.fade-out-ball {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.minigame-hint {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #b45309;
+  margin: 0;
+  text-align: center;
+}
+
+.pelota-bounce-area {
+  width: 100%;
+  max-width: 310px;
+  height: 160px;
+  background: #fffdf5;
+  border: 2px dashed #f59e0b;
+  border-radius: 18px;
+  position: relative;
+  overflow: hidden;
+  touch-action: none;
+  box-shadow: inset 0 0 12px rgba(245, 158, 11, 0.12);
+}
+
+.bouncing-ball {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-weight: 900;
+  font-size: 1.15rem;
+  cursor: grab;
+  user-select: none;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+  transition: background-color 0.15s ease, opacity 0.3s ease;
+  will-change: transform;
+}
+
+.bouncing-ball:active {
+  cursor: grabbing;
+}
+
+.bouncing-ball.ball-locked {
+  cursor: wait;
+}
+
+/* MINI-JUEGO DÍA 11: CANDADO 11:11 */
+.candado-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 10px 0;
+  transition: opacity 0.45s ease;
+}
+
+.candado-wrapper.fade-out-candado {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.candado-display {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #fffdf5;
+  border: 2px dashed #f59e0b;
+  padding: 14px 18px;
+  border-radius: 20px;
+  box-shadow: inset 0 0 12px rgba(245, 158, 11, 0.15);
+}
+
+.digit-wheel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.btn-digit-arrow {
+  background: #fef08a;
+  border: 1px solid #f59e0b;
+  color: #b45309;
+  border-radius: 8px;
+  width: 34px;
+  height: 26px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: transform 0.1s ease;
+}
+
+.btn-digit-arrow:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
+
+.btn-digit-arrow:active:not(:disabled) {
+  transform: scale(0.9);
+}
+
+.digit-val {
+  font-size: 1.8rem;
+  font-weight: 900;
+  color: #4a2c11;
+  width: 38px;
+  height: 48px;
+  background: #ffffff;
+  border: 1.5px solid #d97706;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.08);
+}
+
+.digit-colon {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #d97706;
+  margin: 0 2px;
+}
+
+.candado-success-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.candado-success-text {
+  font-size: 1.05rem;
+  font-weight: 800;
+  color: #16a34a;
+  margin: 0;
+}
+
+.btn-presioname {
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 24px;
+  font-size: 0.98rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 5px 18px rgba(217, 119, 6, 0.4);
+  transition: all 0.2s ease;
+}
+
+/* MINI-JUEGO DÍA 12: PASTEL Y 20 VELAS REALES */
+.pastel-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  transition: opacity 0.5s ease;
+}
+
+.pastel-container.fade-out-pastel {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cake-illustration {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 6px;
+}
+
+.candles-grid-20 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  max-width: 260px;
+  margin-bottom: -12px;
+  z-index: 2;
+}
+
+.candle-item-small {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.flame-small {
+  width: 8px;
+  height: 12px;
+  background: radial-gradient(circle, #fef08a 0%, #f59e0b 60%, #dc2626 100%);
+  border-radius: 50% 50% 20% 20%;
+  box-shadow: 0 0 6px #f59e0b;
+  animation: flameFlicker 0.6s infinite alternate ease-in-out;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.flame-small.off {
+  opacity: 0;
+  transform: scale(0.2);
+}
+
+.candle-stick-small {
+  width: 5px;
+  height: 18px;
+  background: linear-gradient(180deg, #3b82f6, #93c5fd);
+  border-radius: 3px;
+}
+
+@keyframes flameFlicker {
+  0% { transform: scale(1) rotate(-2deg); }
+  100% { transform: scale(1.15) rotate(2deg); }
+}
+
+.cake-body-decor {
+  font-size: 5rem;
+  line-height: 1;
+}
+
+/* TEXTO CON BRILLITOS DÍA 12 */
+.bday-sparkle-text-box {
+  position: relative;
+  padding: 10px;
+}
+
+.bday-text-sparkling {
+  font-weight: 600;
+  color: #4a2c11;
+  text-shadow: 0 0 12px rgba(245, 158, 11, 0.4);
+}
+
+.star-bday {
+  position: absolute;
+  pointer-events: none;
+  animation: starBreathe 2.4s infinite ease-in-out;
+}
+
+.star-1 { top: -10px; left: -10px; width: 26px; height: 26px; animation-delay: 0s; }
+.star-2 { bottom: -10px; right: -10px; width: 28px; height: 28px; animation-delay: 0.8s; }
+.star-3 { top: -14px; right: 10px; width: 22px; height: 22px; animation-delay: 1.4s; }
+
+/* MINI-JUEGO DÍA 13: CORAZÓN RCP */
+.rcp-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+}
+
+.rcp-heart-box {
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease;
+}
+
+.rcp-heart-box:active {
+  transform: scale(0.85);
+}
+
+.rcp-heart-box.beating-fast {
+  animation: heartFastBeat 0.45s infinite ease-in-out;
+}
+
+@keyframes heartFastBeat {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.25); }
+}
+
+/* REPRODUCTOR DE MÚSICA */
+.music-player-card {
+  width: 100%;
+  background: rgba(245, 158, 11, 0.06);
+  border: 1px dashed rgba(245, 158, 11, 0.35);
+  border-radius: 20px;
+  padding: 16px 14px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.vinyl-disc-container {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #2b1810 0%, #000000 75%);
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: transform 0.3s ease;
+}
+
+.vinyl-disc-container.spinning {
+  animation: spinVinyl 5s linear infinite;
+}
+
+@keyframes spinVinyl {
+  100% { transform: rotate(360deg); }
+}
+
+.vinyl-grooves {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1px dashed rgba(255, 255, 255, 0.18);
+  pointer-events: none;
+}
+
+.vinyl-center-label {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: #d97706;
+  border: 3.5px solid #fef08a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  box-shadow: inset 0 0 8px rgba(0,0,0,0.4);
+}
+
+.vinyl-cover-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.player-info {
+  margin-bottom: 10px;
+}
+
+.player-track-tag {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: #b45309;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.scrubber-container {
+  width: 100%;
+  max-width: 270px;
+  margin-bottom: 12px;
+}
+
+.audio-scrubber {
+  width: 100%;
+  accent-color: #d97706;
+  cursor: pointer;
+  height: 6px;
+}
+
+.time-display-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #7c4a27;
+  margin-top: 4px;
+}
+
+.btn-play-pause {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  border: none;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 6px 16px rgba(217, 119, 6, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.btn-play-pause:hover {
+  transform: scale(1.05);
+}
+
+/* MARCO NAVIDEÑO DEL VIDEO */
+.video-wrapper-christmas {
+  width: 100%;
+  max-width: 320px;
+  max-height: 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 5px;
+  background: linear-gradient(135deg, #dc2626 0%, #f59e0b 50%, #16a34a 100%);
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(220, 38, 38, 0.3), 0 0 15px rgba(245, 158, 11, 0.25);
+  margin: 4px 0;
+}
+
+.video-element-christmas {
+  width: 100%;
+  max-height: 368px;
+  object-fit: contain;
+  display: block;
+  border-radius: 15px;
+  background-color: #000000;
+  border: 2px solid #ffffff;
+}
+
+.media-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.media-element {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+  border-radius: 16px;
+  box-shadow: 0 6px 18px rgba(124, 74, 39, 0.15);
+  border: 3px solid #ffffff;
+}
+
+/* TARJETA DE RASPA Y GANA */
+.scratch-card-wrapper {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  margin-top: 4px;
+}
+
+.scratch-content-behind {
+  width: 290px;
+  height: 135px;
+  background: #fffdf5;
+  border: 2px dashed #f59e0b;
+  border-radius: 16px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 14px;
+  box-shadow: inset 0 0 12px rgba(245, 158, 11, 0.15);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.4s ease;
+}
+
+.scratch-content-behind.shimmer-active {
+  border: 2.5px solid #f59e0b;
+  box-shadow: 0 0 25px rgba(245, 158, 11, 0.4);
+}
+
+.scratch-content-behind.shimmer-active::after {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -120%;
+  width: 60%;
+  height: 200%;
+  background: linear-gradient(
+    90deg, 
+    transparent 0%, 
+    rgba(255, 255, 255, 0.8) 50%, 
+    transparent 100%
+  );
+  transform: rotate(25deg);
+  animation: shineSweep 3s infinite ease-in-out;
+  pointer-events: none;
+}
+
+@keyframes shineSweep {
+  0% { left: -120%; }
+  35%, 100% { left: 180%; }
+}
+
+.scratch-coupon-tag {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: #b45309;
+  letter-spacing: 0.5px;
+  margin-top: 4px;
+}
+
+.scratch-reward-text {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: #4a2c11;
+  margin-top: 4px;
+  line-height: 1.35;
+}
+
+.scratch-canvas {
+  position: absolute;
+  top: 0;
+  width: 290px;
+  height: 135px;
+  border-radius: 16px;
+  cursor: pointer;
+  touch-action: none;
+  box-shadow: 0 6px 16px rgba(124, 74, 39, 0.18);
+}
+
+.btn-download-icon-only {
+  margin-top: 14px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f59e0b, #d97706);
+  color: #ffffff;
+  border: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(217, 119, 6, 0.4);
+  transition: transform 0.2s ease;
+}
+
+.btn-download-icon-only:hover {
+  transform: scale(1.08);
+}
+
+.interior-footer-tag {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #b45309;
+  padding-bottom: 20px;
+}
