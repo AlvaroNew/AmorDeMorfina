@@ -40,13 +40,13 @@ export const DIAS_DATA = Array.from({ length: 31 }, (_, index) => {
   if (dia === 2) {
     config.mensaje = "En este día del mes comenzamos a ver Si la vida te la da mandarinas, en una de las actividades que más me encanta hacer contigo, y espero poder terminar de ver la serie pero siempre recordar los momentos en que la vimos y las series que veremos. Te amo muto mi vida, seré tu acero o tu ratón de biblioteca, pero ten por seguro que sea lo que sea, seré tuyo";
     config.imagen = "/img/mandarina2.jpeg";
-    config.cupon = "Ver Si la vida te da mandarinas comiendo un rico wantan";
+    config.cupon = "Galletitas";
   }
   if (dia === 3) {
     config.mensaje = "Mi amor, siempre que escucho las canciones de Humbe, ver el color celeste y los perritos no puedo evitar acordarme de tí y desear que ojalá estuvieras a mi lado en ese momento. Te amoooo";
     config.musica = "/musica/morfina.mp3";
     config.miniatura = "/miniaturas/morfina.jpg";
-    config.cupon = "Vale por tu postre favorito pagado por mí.";
+    config.cupon = "Caramelitosss";
   }
   if (dia === 4) {
     config.mensaje = "El 4 de Junio dijiste que serías mi pesadilla por tu carácter, sigues siendo mi sueño y lo que más quiero en la vida, tu carácter no es un problema para mí. y quiero estar siempre ahí para tí sin importar que pase. Te amo incondicionalmente y a toda hora del día\n\nSi te consideras una pesadilla, para mí eres la mejor de mis pesadillas como dice la canción, te amo muto muto muto";
@@ -106,7 +106,7 @@ export const DIAS_DATA = Array.from({ length: 31 }, (_, index) => {
   if (dia === 18) {
     config.mensaje = "Día en que comenzo la travesía de las galletitas, te la dí muestras jugabamos al UNO, estabas hasta el otro lado de la mesa, es un recuerdo muy especial de tí";
     config.imagen = "/img/galletita18.jpeg";
-    config.cupon = "Muchas Galletitaaassss";
+    config.cupon = "Muchas Galletitasss";
   }
   if (dia === 19) {
     config.mensaje = "Algún día lo firmarás mi amor???";
@@ -156,7 +156,7 @@ export const DIAS_DATA = Array.from({ length: 31 }, (_, index) => {
   if (dia === 29) {
     config.mensaje = "Un pollito para el que tiene el corazon de uno";
     config.imagen = "/img/pollito29.jpeg";
-    config.cupon = "Caramelitos y Naranjitas dulcesss";
+    config.cupon = "Naranjitas dulcesss y el poshito";
   }
   if (dia === 30) {
     config.mensaje = "Tambien te cocinaré en un futuro no muy lejano";
